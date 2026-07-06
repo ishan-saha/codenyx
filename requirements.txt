@@ -1,0 +1,6 @@
+vulnhawk
+requests
+fastapi
+uvicorn
+pydantic
+dotenv
